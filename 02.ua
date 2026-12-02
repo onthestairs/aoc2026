@@ -5,24 +5,16 @@ Input₃  ← "vbgyor"
 Input₄  ← "vvvvvv"
 Pattern ← "roygbv"
 
-# ⊞(-) ⊸∘ °⊏ Pattern
+Input₁ ¤Pattern
 
-# Example ← ⊂ "r" "obbvb"
-# Example ← ⊂ "r" "roygbv"
-# Example ← ⊂ "r" &fras "./data/02.txt"
+P₁ ← (
+  ⊂ "r"
+  ♭⊞(˜⊗)
+  ⊸(↘1)
+  ⊙(⇌↘1⇌)
+  ◿6˜-
+  +⊸(×6=0)
+  /+
+)
 
-Input₀ ¤Pattern
-
-⊞(˜⊗)
-
-♭
-
-⊸(↘1)
-
-⊙(⇌↘1⇌)
-
-◿6˜-
-
-+⊸(×6=0)
-
-/+
+P₁
