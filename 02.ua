@@ -3,18 +3,30 @@ Input₁  ← "obbvb"
 Input₂  ← "roygbv"
 Input₃  ← "vbgyor"
 Input₄  ← "vvvvvv"
+Input₅  ← "rybryb"
+Input₆  ← "vrvbvg"
+Input₇  ← "groovyyoyo"
+Input₈  ← "roygbvroygbvroygbv"
 Pattern ← "roygbv"
 
-Input₁ ¤Pattern
-
-P₁ ← (
-  ⊂ "r"
+CountLength ← (
+  ⊙(¤)
+  ⊂"r"
   ♭⊞(˜⊗)
   ⊸(↘1)
   ⊙(⇌↘1⇌)
-  ◿6˜-
-  +⊸(×6=0)
+  +⊸(×6=0)◿6˜-
   /+
 )
 
-P₁
+P₁ ← (
+  CountLength
+)
+P₂ ← (
+  ⊙♭
+  ⊙(⊂⊙(⇌)°⊂)
+  ˜⊏⊙(⍏)⟜(⊸˜⊗)
+  ⊙(Pattern◌)
+  CountLength
+)
+⊃(P₁)(P₂) Input₀ Pattern
